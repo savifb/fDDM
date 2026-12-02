@@ -117,12 +117,11 @@ ul {
   height: 100%;
 }
 
-.footer-area {
+.footer__area {
   grid-area: footer;
   width: 100%;
-  background-color: #241412;
-  color: #EDE3DF;
   padding-top: 5rem;
+  background-color: #f1ebea;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
@@ -703,7 +702,7 @@ ul {
 }
 
 .floating-tag-1 {
-  top: -1.25rem;
+  top: -0.25rem;
   left: -1rem;
 }
 
@@ -1305,7 +1304,7 @@ ul {
   box-shadow: 0 10px 28px rgba(92, 40, 31, 0.08);
 }
 
-.card-quote-icon {
+.testimonial__quote-icon {
   font-family: "Playfair Display", Georgia, serif;
   font-size: 4rem;
   line-height: 1;
@@ -1316,7 +1315,7 @@ ul {
   user-select: none;
 }
 
-.rating-stars {
+.testimonial__rating {
   color: #F5A623;
   font-size: 1.15rem;
   letter-spacing: 2px;
@@ -1340,7 +1339,7 @@ ul {
   border-top: 1px solid #F0D9D0;
 }
 
-.author-avatar {
+.testimonial__avatar {
   width: 3.25rem;
   height: 3.25rem;
   border-radius: 50%;
@@ -1348,7 +1347,12 @@ ul {
   border: 2px solid #9C3D54;
 }
 
-.author-name {
+.testimonial__details {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial__name {
   display: block;
   font-style: normal;
   font-weight: 700;
@@ -1356,7 +1360,7 @@ ul {
   color: #2D1D1B;
 }
 
-.author-event {
+.testimonial__event {
   display: block;
   font-size: 0.8125rem;
   color: #D48149;
